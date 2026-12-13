@@ -1,2 +1,1 @@
-# algorithms
-My implementations of various algorithms
+# cs-learning
